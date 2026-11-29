@@ -3,6 +3,7 @@
         "protocolUseSSL": true,
         "domain": "__DOMAIN__",
         "port": "__PORT__",
+        "host": "127.0.0.1",
         "urlPath": "__PATH__",
         "loglevel": "info",
         "useCDN": false,
